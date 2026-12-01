@@ -1,7 +1,8 @@
 {
   "expo": {
     "name": "Terena Radio Live",
-    "slug": "terena-radio-live",
+    "slug": "terena-radio-1",
+    "owner": "rostelias-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -42,6 +43,11 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b1cd15e8-900a-41a7-84d1-643118d8b6e1"
+      }
     }
   }
 }
