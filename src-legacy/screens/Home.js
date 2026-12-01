@@ -29,8 +29,8 @@ function LiveGlow({ active }) {
       toValue: 1, duration: 5200, useNativeDriver: false,
     }));
     const breathing = Animated.loop(Animated.sequence([
-      Animated.timing(pulse, { toValue: 1, duration: 1500, useNativeDriver: true }),
-      Animated.timing(pulse, { toValue: 0, duration: 1500, useNativeDriver: true }),
+      Animated.timing(pulse, { toValue: 1, duration: 1500, useNativeDriver: false }),
+      Animated.timing(pulse, { toValue: 0, duration: 1500, useNativeDriver: false }),
     ]));
     colors.start();
     breathing.start();
