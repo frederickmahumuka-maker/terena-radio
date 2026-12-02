@@ -1,4 +1,7 @@
 {
+  "cli": {
+    "appVersionSource": "remote"
+  },
   "build": {
     "preview": {
       "distribution": "internal",
@@ -10,6 +13,7 @@
     },
     "production": {
       "node": "22.14.0",
+      "autoIncrement": true,
       "android": {
         "buildType": "app-bundle",
         "image": "latest"
